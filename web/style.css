@@ -1,0 +1,16 @@
+body {
+    font-family: Arial;
+    margin: 30px;
+}
+
+.form input {
+    margin: 5px;
+    padding: 6px;
+}
+
+button {
+    padding: 8px 14px;
+    background: green;
+    color: white;
+    border: none;
+}
